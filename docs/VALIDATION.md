@@ -14,7 +14,9 @@ Fecha: 1 de diciembre de 2026.
 - Sintaxis Python comprobada con compileall, JavaScript con node --check y script de instalación Windows con el parser de PowerShell. Pylance no respondió a las consultas de sintaxis; no se afirma un análisis estático completo.
 - Questionary y PyInstaller continúan en sus versiones publicadas actuales. Graphify 0.9.95 conserva Python 3.10+; la versión 0.9.124 exige 3.11.5+ y no se migró automáticamente. Se compararon los demás proveedores con upstream y se documentaron los snapshots conservados en el README.
 
-Pendiente: ejecutar los workflows actualizados en GitHub y validar los otros sistemas en runners nativos. No se publicaron releases ni se modificó la instalación global; la release pública consultada sigue en 0.2.0. No se ejecutó el script de navegador independiente: las comprobaciones fueron con Chromium integrado, no Safari/iPhone real.
+La [primera ejecución de builds en GitHub](https://github.com/Recamm/createapp/actions/runs/46770735048) aprobó Windows x64, Linux x64/ARM64 y macOS Intel. Los tests de Windows y Ubuntu también aprobaron. Los dos jobs de macOS ARM64 se cancelaron sin ejecutar pasos: GitHub informó `The configuration 'macos-14-arm64-us-default' is not supported`. El borrador se omitió por depender de todos los builds. Se corrigieron ambos workflows para usar `macos-15`, conservando `macos-15-intel` para Intel.
+
+Pendiente: repetir los workflows con el runner corregido y verificar los cinco builds antes de publicar 0.2.3. No se modificó la instalación global; la release pública consultada después de la primera validación ya es 0.2.2. No se ejecutó el script de navegador independiente: las comprobaciones fueron con Chromium integrado, no Safari/iPhone real.
 
 ## 0.2.2: skills incrementales en Windows
 

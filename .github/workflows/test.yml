@@ -8,7 +8,7 @@ jobs:
   test:
     strategy:
       matrix:
-        runner: [ubuntu-22.04, windows-2022, macos-14]
+        runner: [ubuntu-22.04, windows-2022, macos-15]
     runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v7

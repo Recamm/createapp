@@ -19,9 +19,11 @@ Las versiones que incluyen el verificador comprueban conectividad y consultan `/
 | linux-arm64 | ubuntu-22.04-arm | tar.gz |
 | windows-x64 | windows-2022 | zip |
 | macos-x64 | macos-15-intel | tar.gz |
-| macos-arm64 | macos-14 | tar.gz |
+| macos-arm64 | macos-15 | tar.gz |
 
 Windows ARM64 nativo no está incluido. La compatibilidad fuera de esos runners requiere pruebas adicionales. No se intenta compilar Windows o macOS desde Linux.
+
+Los tests de macOS también usan `macos-15` (ARM64). No usar `macos-14`: GitHub rechaza esa configuración antes de ejecutar pasos y, al faltar un build, omite el job que prepara el borrador. El build Intel conserva `macos-15-intel`.
 
 ## Assets de release
 
