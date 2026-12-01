@@ -33,6 +33,8 @@ Cada archivo incluye un ejecutable y licencias. SHA256SUMS reúne hashes de los 
 
 El build usa PyInstaller 6.22.3 y Questionary 2.1.1. Las dependencias de build tienen rangos transitivos; no se afirma reproducibilidad bit a bit. El contenido de las skills sí queda fijado por el catálogo de fuentes.
 
+La configuración 0.2.3 usa checkout/setup-python v7, upload-artifact v7 y download-artifact v8. Estas acciones usan Node 24 internamente y requieren runners actualizados (setup-python/checkout: 2.327.1+); no agregan Node como requisito del ejecutable. Se mantienen los cinco targets y Python 3.12 para los builds. Los cambios de CI deben confirmarse en GitHub Actions, no solo en el equipo local.
+
 ## Lo que queda por configurar para una distribución madura
 
 - Firma Authenticode en Windows y firma/notarización de Apple con credenciales del responsable del proyecto.

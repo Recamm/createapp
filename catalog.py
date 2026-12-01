@@ -10,6 +10,7 @@ PACKS = [
     {"id": "graphify", "name": "Graphify", "default": False, "detail": "Opcional: mapa del código, solo bajo pedido. Su CLI se prepara en un entorno local separado."},
     {"id": "impeccable", "name": "Impeccable", "default": False, "detail": "Opcional: refinamiento visual y auditoría de interfaces bajo pedido. Sin motor, hooks ni comandos nativos."},
     {"id": "find-skills", "name": "Find Skills", "default": False, "detail": "Opcional: descubrir y evaluar skills bajo pedido. No instala ni actualiza otras skills automáticamente."},
+    {"id": "modern-web-guidance", "name": "Modern Web Guidance", "default": False, "detail": "Opcional, solo web: APIs nativas, compatibilidad y fallbacks. Guías locales sin Node; CLI separado con Node.js 22+."},
 ]
 
 AGENTS = {"copilot": "GitHub Copilot", "codex": "Codex", "claude": "Claude Code", "cursor": "Cursor", "opencode": "OpenCode"}
@@ -31,6 +32,7 @@ ROLES = {
     "graph": ("graphify", "Graphify-Labs/graphify", ["graphify/skill-agents.md"], "Bajo pedido: construir o consultar un mapa estructural. No ejecutar escaneos, watchers ni servicios automáticamente."),
     "impeccable": ("impeccable", "pbakaus/impeccable", [".agents/skills/impeccable/SKILL.md"], "Bajo pedido: refinar o auditar una interfaz con Impeccable. Respetar DESIGN.md y el alcance aprobado; no duplicar revisiones ni iniciar otro proceso visual."),
     "find-skills": ("find-skills", "vercel-labs/skills", ["skills/find-skills/SKILL.md"], "Bajo pedido: buscar y evaluar skills para una necesidad concreta. Revisar origen, contenido y licencia; no instalar ni actualizar skills sin autorización explícita."),
+    "modern-web-guidance": ("modern-web-guidance", "GoogleChrome/modern-web-guidance", ["skills/modern-web-guidance/SKILL.md"], "Consultar APIs web modernas, compatibilidad entre navegadores y fallbacks al implementar HTML, CSS o JavaScript del navegador. No dirigir el proceso ni modernizar código ajeno al cambio."),
     "react": ("vercel_react", "vercel-labs/agent-skills", ["skills/react-best-practices/SKILL.md"], "Aplicar patrones de rendimiento React a código React. Omitir reglas de Next.js en Vite y APIs incompatibles con la versión instalada."),
     "web-review": ("vercel_web", "vercel-labs/agent-skills", ["skills/web-design-guidelines/SKILL.md"], "Bajo pedido o al cerrar un cambio de interfaz: revisar accesibilidad y comportamiento sin rediseñar la identidad."),
     "composition": ("vercel_composition", "vercel-labs/agent-skills", ["skills/composition-patterns/SKILL.md"], "Bajo pedido: mejorar componentes con complejidad demostrada. No crear compound components ni contextos por anticipado."),
@@ -49,6 +51,7 @@ DEFAULTS = {
 
 def roles_for(config, *, include_unselected=False):
     enabled = set(config["packs"])
+    if config["stack"] not in ("react-vite", "nextjs", "web"): enabled.discard("modern-web-guidance")
     if config["vercel_react"] and config["stack"] in ("react-vite", "nextjs"): enabled.add("vercel_react")
     if config["vercel_web"] and config["stack"] in ("react-vite", "nextjs", "web"): enabled.add("vercel_web")
     if config["vercel_composition"] and config["stack"] in ("react-vite", "nextjs"): enabled.add("vercel_composition")

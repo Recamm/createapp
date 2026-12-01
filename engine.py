@@ -182,6 +182,14 @@ Podés editar POLICY.md para cambiar acuerdos; editar config.json por sí solo n
 """
     return files, roles
 
+def role_warnings(roles):
+    messages = []
+    if "graph" in roles: messages.append("Graphify queda preparado. La instalación de su CLI requiere ejecutar el script local indicado.")
+    if "impeccable" in roles: messages.append("Impeccable se incluye como referencia bajo pedido, sin motor, hooks, detector ni modos live/generate.")
+    if "find-skills" in roles: messages.append("Find Skills permite búsquedas bajo pedido con conexión; no instala Node/npm, el CLI ni otras skills.")
+    if "modern-web-guidance" in roles: messages.append("Modern Web Guidance incluye guías locales sin Node ni conexión. Su CLI opcional requiere Node.js 22+, npm y conexión; no se instala ni se ejecutan escaneos automáticamente.")
+    return messages
+
 def preview(raw, workspace):
     config, target = validate(raw, workspace)
     if (target / ".createapp").exists(): raise ConfigError("El destino ya contiene .createapp. Ejecutá createapp sin --apply/--preview, o usá --add-skills para agregar solo faltantes.")
@@ -199,9 +207,7 @@ def preview(raw, workspace):
     if config["coordinator"] == "matt": messages.append("Matt es el único coordinador; el flujo de Superpowers queda desactivado.")
     if config["stack"] == "auto": messages.append("No se detectó stack.")
     if config["template"] == "config-only": messages.append("Se generan reglas y skills. El código existente se conserva; no se crea una app nueva.")
-    if "graphify" in config["packs"]: messages.append("Graphify queda preparado. La instalación de su CLI requiere ejecutar el script local indicado.")
-    if "impeccable" in roles: messages.append("Impeccable se incluye como referencia bajo pedido, sin motor, hooks, detector ni modos live/generate.")
-    if "find-skills" in roles: messages.append("Find Skills permite búsquedas bajo pedido con conexión; no instala Node/npm, el CLI ni otras skills.")
+    messages.extend(role_warnings(roles))
     digest = hashlib.sha256(json_text(config).encode()).hexdigest()
     return {"config": config, "target": str(target), "config_hash": digest, "roles": list(roles), "files": sorted(files), "conflicts": conflicts, "warnings": messages, "sources": [{"repo": r, "commit": s["commit"], "files": len(s["files"]), "bytes": sum(x["size"] for x in s["files"])} for r, s in sources.items()]}
 
@@ -304,7 +310,7 @@ def _addition_plan(names, project):
     conflicts = []
     for name in [*files, *source_paths]:
         if name not in originals and _read_local(target, name) is not None: conflicts.append(name)
-    result = {"mode": "incremental", "skills": selected, "config": config, "target": str(target), "config_hash": digest, "roles": selected, "files": sorted(files), "conflicts": conflicts, "warnings": ["Solo se agregan skills faltantes. Se conservan perfiles, fuentes, reglas y decisiones existentes."], "sources": [{"repo": repo, "commit": source["commit"], "files": len(source["files"]), "bytes": sum(entry["size"] for entry in source["files"])} for repo, source in sources.items()]}
+    result = {"mode": "incremental", "skills": selected, "config": config, "target": str(target), "config_hash": digest, "roles": selected, "files": sorted(files), "conflicts": conflicts, "warnings": ["Solo se agregan skills faltantes. Se conservan perfiles, fuentes, reglas y decisiones existentes.", *role_warnings(roles)], "sources": [{"repo": repo, "commit": source["commit"], "files": len(source["files"]), "bytes": sum(entry["size"] for entry in source["files"])} for repo, source in sources.items()]}
     return result, files, sources, originals, root, target
 
 def preview_additions(names, project):

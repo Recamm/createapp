@@ -69,11 +69,11 @@ def main():
         subprocess.run([str(binary), str(additive), '--apply', str(cfg)], env=env, stdout=subprocess.DEVNULL, check=True)
         preserved = {name: (additive / name).read_bytes() for name in ('AGENTS.md', '.agents/skills/ca-workflow/SKILL.md', '.createapp/POLICY.md')}
         original_lock = json.loads((additive / '.createapp/sources.lock.json').read_text(encoding='utf-8'))
-        command = [str(binary), str(additive), '--add-skills', 'ux', 'find-skills']
+        command = [str(binary), str(additive), '--add-skills', 'ux', 'find-skills', 'modern-web-guidance']
         plan = json.loads(subprocess.check_output([*command, '--dry-run'], env=env, text=True))
-        assert plan['roles'] == ['find-skills', 'ux']
+        assert plan['roles'] == ['find-skills', 'modern-web-guidance', 'ux']
         result = json.loads(subprocess.check_output(command, env=env, text=True))
-        assert result['roles'] == 2
+        assert result['roles'] == 3
         for name, data in preserved.items():
             current = (additive / name).read_bytes()
             assert current.startswith(data) if name.endswith('POLICY.md') else current == data, name

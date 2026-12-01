@@ -1,4 +1,4 @@
-# CreateApp 0.2
+# CreateApp 0.2.3
 
 Configurá skills y reglas en un **proyecto existente** desde un menú de terminal. También incluye una interfaz opcional de navegador.
 
@@ -105,6 +105,7 @@ El menú utiliza flechas, Espacio para marcar y Enter para continuar. Los paquet
 | Graphify | Opcional, desmarcado: mapa consultable, solo bajo pedido |
 | Impeccable | Opcional, desmarcado: refinamiento y auditoría visual, solo bajo pedido |
 | Find Skills | Opcional, desmarcado: descubrir y evaluar skills, sin instalarlas automáticamente |
+| Modern Web Guidance | Opcional, desmarcado y solo web: APIs nativas, compatibilidad y fallbacks; guías locales sin Node |
 | Vercel React Best Practices | Recomendado para React/Next.js |
 | Web Design Guidelines | Recomendado para web |
 | Composition Patterns | Opcional, bajo pedido |
@@ -121,6 +122,8 @@ Impeccable queda desmarcado porque sus revisiones y recomendaciones visuales se 
 
 Find Skills queda desmarcado porque descubrir nuevas capacidades es una tarea puntual, no un paso obligatorio de cada proyecto. Conviene activarlo para buscar y comparar skills bajo pedido; instalarlas o actualizarlas requiere autorización explícita sobre su origen y alcance local/global.
 
+Modern Web Guidance queda desmarcado porque complementa tareas web concretas, no coordina el proyecto ni obliga a modernizarlo. Al activarlo se consultan guías locales pertinentes para HTML, CSS y JavaScript del navegador, respetando los navegadores objetivo y los componentes existentes. Se omite en Python/backend.
+
 ## Reglas compartidas
 
 `.createapp/POLICY.md` expresa las excepciones configuradas a los procesos originales:
@@ -135,6 +138,7 @@ Find Skills queda desmarcado porque descubrir nuevas capacidades es una tarea pu
 - Graphify no inicia análisis, watchers, servicios o llamadas a modelos automáticamente.
 - Impeccable se consulta bajo pedido, sin motor, hooks ni catálogo remoto automático; respeta DESIGN.md y la revisión consolidada.
 - Find Skills no instala ni actualiza otras skills automáticamente, ni convierte los resultados remotos en fuentes revisadas del catálogo.
+- Modern Web Guidance prioriza sus guías locales, sin búsquedas CLI obligatorias ni escaneos automáticos; no fuerza APIs sin soporte, casts inseguros ni cambios de build.
 
 Se generan **perfiles locales adaptados `ca-*`**. Los originales se conservan sin modificar como referencias fijadas por commit, fuera de las carpetas que descubren skills. No se instalan los plugins oficiales completos, sus hooks, dashboards ni comandos nativos.
 
@@ -183,15 +187,23 @@ Impeccable agrega el perfil adaptado `ca-impeccable` y sus guías originales de 
 
 Find Skills agrega `ca-find-skills` y su guía original fijada por commit. La guía se instala sin conexión; descubrir skills en skills.sh requiere acceso web. La búsqueda CLI con `npx skills find` necesita Node.js/npm y conexión, que CreateApp no instala. Se priorizan las herramientas web disponibles y se revisan contenido, scripts y licencia antes de recomendar una skill. No se habilita la instalación global ni se usa `-g -y` por defecto.
 
+Modern Web Guidance agrega `ca-modern-web-guidance`, el SKILL.md original y 214 guías Markdown fijadas por commit. Se instalan y consultan sin Node ni conexión; no incluye el CLI, plugins, políticas TOML ni la skill de extensiones de Chrome. Los originales se conservan sin modificar, pero el perfil adaptado no aplica su activación obligatoria ni sus búsquedas automáticas con `@latest`.
+
+Si se necesita el CLI, requiere una ejecución externa autorizada, Node.js 22+, npm y conexión: `npx modern-web-guidance@1.0.3 search "responsive data table"` (en Windows, `npx.cmd`). CreateApp no lo descarga ni ejecuta por sí solo. Los resultados remotos y la compatibilidad actual pueden diferir del snapshot local. `legacy-scan` se reserva para una modernización amplia pedida explícitamente: no es una auditoría completa y hay que verificar falsos positivos.
+
 Las pruebas Python/Playwright de Anthropic también necesitan sus herramientas si se ejecutan literalmente. El asistente debe reutilizar su herramienta de navegador disponible cuando corresponda. `--doctor` informa requisitos; no los instala ni afirma que estén comprobados por encontrar un nombre en PATH.
 
 ## Fuentes y skills.sh
 
-Catálogo base revisado el 24 de octubre de 2026; [Impeccable](https://github.com/pbakaus/impeccable) y [Find Skills](https://skills.sh/vercel-labs/skills/find-skills) incorporados el 1 de noviembre de 2026. Se buscaron skills en [skills.sh](https://skills.sh) y se incorporaron fuentes originales de [Vercel](https://github.com/vercel-labs/agent-skills), [Vercel openreview](https://github.com/vercel-labs/openreview) y [Supabase](https://github.com/supabase/agent-skills).
+Catálogo base revisado el 24 de octubre de 2026; [Impeccable](https://github.com/pbakaus/impeccable) y [Find Skills](https://skills.sh/vercel-labs/skills/find-skills) incorporados el 1 de noviembre. Revisión de vigencia: 1 de diciembre de 2026. Se incorporó [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) y se actualizó la selección de [Vercel](https://github.com/vercel-labs/agent-skills): Web Design Guidelines ahora incluye sus reglas fijadas para consulta sin red. React y Composition conservan el mismo contenido.
 
 `source-cache/` incluye las fuentes revisadas para poder configurar sin conexión. `sources.lock.json` fija sus commits y hashes de blob Git. Las fuentes se preparan antes de escribir el proyecto y se verifica su contenido; no se ejecutan scripts al instalarlas.
 
-Algunas referencias, como Web Design Guidelines, proponen consultar documentación remota actualizada al usarlas. Esa consulta dinámica se trata como referencia y no queda fijada por el hash del pack.
+Las consultas adicionales a documentación remota se tratan como referencias y no quedan fijadas por el hash del pack. El snapshot local de Modern Web Guidance no garantiza que sus datos de compatibilidad sigan vigentes.
+
+La revisión de vigencia no reemplaza todos los proveedores por su último commit: Superpowers, Impeccable, UI UX Pro Max, Addy, Matt y Graphify tienen cambios upstream que requieren una migración revisada por separado. Se conservaron sus snapshots existentes. Find Skills, Ponytail y Anthropic no muestran cambios en los archivos seleccionados; Supabase y Next conservan el commit vigente al revisar. Questionary 2.1.1 y PyInstaller 6.22.3 siguen siendo las versiones publicadas actuales.
+
+Graphify se conserva en `graphifyy==0.9.95`: la versión 0.9.124 exige Python 3.11.5+ y no es una actualización compatible con el requisito anterior de Python 3.10+. ECC no se instala como paquete ni añade otro coordinador.
 
 ## Desarrollo y publicación
 

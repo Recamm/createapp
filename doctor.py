@@ -20,4 +20,10 @@ def inspect(project):
     if "graph" in roles:
         binary = project / ".createapp/tools/graphify" / ("Scripts/graphify.exe" if sys.platform == "win32" else "bin/graphify")
         checks.append({"tool": "Graphify local", "found": binary.is_file(), "path": str(binary), "purpose": "Opcional, instalación manual; sin watchers automáticos."})
+    if {"modern-web-guidance", "find-skills"} & set(roles):
+        requirement = "Node.js 22+" if "modern-web-guidance" in roles else "Node.js"
+        node = shutil.which("node")
+        npx = shutil.which("npx")
+        checks.append({"tool": "Node.js (opcional)", "found": bool(node), "path": node, "purpose": f"{requirement} para búsquedas CLI externas. La versión no se comprueba por encontrar el ejecutable. Las guías locales no lo necesitan."})
+        checks.append({"tool": "npm/npx (opcional)", "found": bool(npx), "path": npx, "purpose": "Runner externo para búsquedas CLI con conexión. No se instala ni ejecuta automáticamente; las guías locales no lo necesitan."})
     return {"version": VERSION, "project": str(project), "standalone": bool(getattr(sys, "frozen", False)), "configured": cfg.is_file(), "checks": checks}

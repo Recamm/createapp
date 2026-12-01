@@ -134,6 +134,93 @@ class EngineTests(unittest.TestCase):
         self.assertNotIn("workflow", roles)
         self.assertNotIn("debug", roles)
 
+    def test_modern_web_is_optional_and_scoped_to_web_stacks(self):
+        repo = "GoogleChrome/modern-web-guidance"
+        self.assertNotIn("modern-web-guidance", preview(self.config, self.root)["roles"])
+        self.config["packs"].append("modern-web-guidance")
+        for stack in ("web", "react-vite", "nextjs"):
+            with self.subTest(stack=stack):
+                self.config["stack"] = stack
+                selected = preview(self.config, self.root)
+                self.assertIn("modern-web-guidance", selected["roles"])
+                self.assertIn(repo, {source["repo"] for source in selected["sources"]})
+                self.assertTrue(any("Node.js 22+" in warning for warning in selected["warnings"]))
+        self.config["stack"] = "python"
+        excluded = preview(self.config, self.root)
+        self.assertNotIn("modern-web-guidance", excluded["roles"])
+        self.assertNotIn(repo, {source["repo"] for source in excluded["sources"]})
+        self.config.update(stack="web", skills=["workflow"])
+        self.assertNotIn("modern-web-guidance", preview(self.config, self.root)["roles"])
+
+    def test_modern_web_installs_offline_without_executable_tools(self):
+        self.config.update(packs=["modern-web-guidance"], coordinator="simple", agents=["copilot", "claude"], vercel_react=False, vercel_web=False)
+        with patch("urllib.request.urlopen", side_effect=AssertionError("network should not be used")):
+            initialize(self.config, self.root, cache=self.root / "empty-cache")
+        target = self.root / "mi-app"
+        base = ".createapp/vendor/GoogleChrome/modern-web-guidance/skills/modern-web-guidance"
+        for skill_root in (".agents/skills", ".claude/skills"):
+            rendered = (target / skill_root / "ca-modern-web-guidance/SKILL.md").read_text(encoding="utf-8")
+            self.assertIn(base + "/guides", rendered)
+            self.assertIn("Node.js 22+", rendered)
+            self.assertIn("modern-web-guidance@1.0.3", rendered)
+            self.assertIn("No usar `@latest`", rendered)
+            self.assertIn("No ejecutar `legacy-scan` automáticamente", rendered)
+            self.assertIn("No usar `as any`", rendered)
+            self.assertFalse((target / skill_root / "modern-web-guidance").exists())
+        lock = json.loads((target / ".createapp/sources.lock.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(lock["sources"]), {"GoogleChrome/modern-web-guidance"})
+        source = lock["sources"]["GoogleChrome/modern-web-guidance"]
+        vendor = target / ".createapp/vendor/GoogleChrome/modern-web-guidance"
+        for entry in source["files"]:
+            data = (vendor / entry["path"]).read_bytes()
+            self.assertEqual(blob_hash(data), entry["sha"])
+            self.assertEqual(len(data), entry["size"])
+            self.assertTrue(entry["path"].endswith(".md") or entry["path"] == "LICENSE")
+        self.assertTrue((vendor / "skills/modern-web-guidance/guides/ui-components/navigation-drawer.md").is_file())
+        self.assertTrue((vendor / "LICENSE").is_file())
+        self.assertFalse((target / "node_modules").exists())
+        self.assertFalse((target / ".claude/settings.json").exists())
+        self.assertFalse((target / ".createapp/tools").exists())
+
+    def test_modern_web_incremental_install_keeps_old_sources(self):
+        from engine import installation, install_additions, preview_additions
+        self.config["skills"] = ["workflow"]
+        initialize(self.config, self.root, fetcher=self.fake)
+        target = self.root / "mi-app"
+        original_lock = json.loads((target / ".createapp/sources.lock.json").read_text(encoding="utf-8"))
+        self.assertIn("modern-web-guidance", installation(target)["available"])
+        plan = preview_additions(["modern-web-guidance"], target)
+        self.assertTrue(any("Node.js 22+" in warning for warning in plan["warnings"]))
+        with patch("urllib.request.urlopen", side_effect=AssertionError("network should not be used")):
+            install_additions(["modern-web-guidance"], target, cache=self.root / "empty-cache")
+        rendered = (target / ".agents/skills/ca-modern-web-guidance/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn(".createapp/additions/", rendered)
+        self.assertNotIn("`.createapp/vendor/GoogleChrome", rendered)
+        updated_lock = json.loads((target / ".createapp/sources.lock.json").read_text(encoding="utf-8"))
+        self.assertEqual(updated_lock["sources"], original_lock["sources"])
+        self.assertEqual(preview_additions(["modern-web-guidance"], target)["roles"], [])
+
+    def test_modern_web_doctor_reports_optional_cli_without_running_it(self):
+        from doctor import inspect
+        self.config.update(packs=["modern-web-guidance"], coordinator="simple", vercel_react=False, vercel_web=False)
+        initialize(self.config, self.root, fetcher=self.fake)
+        with patch("doctor.shutil.which", return_value=None), patch("subprocess.run", side_effect=AssertionError("doctor must not execute tools")):
+            checks = inspect(self.root / "mi-app")["checks"]
+        self.assertEqual(len(checks), 2)
+        self.assertTrue(all(check["found"] is False for check in checks))
+        self.assertTrue(any("22+" in check["purpose"] for check in checks))
+        self.assertTrue(all("opcional" in check["tool"] for check in checks))
+
+    def test_web_guidelines_bundle_verifiable_rules_for_offline_reviews(self):
+        self.config.update(packs=[], coordinator="simple", vercel_react=False, vercel_web=True)
+        with patch("urllib.request.urlopen", side_effect=AssertionError("network should not be used")):
+            initialize(self.config, self.root, cache=self.root / "empty-cache")
+        base = self.root / "mi-app/.createapp/vendor/vercel-labs/agent-skills/skills/web-design-guidelines"
+        skill = (base / "SKILL.md").read_text(encoding="utf-8")
+        rules = (base / "references/command.md").read_bytes()
+        self.assertIn("Do not fetch rules from the network.", skill)
+        self.assertIn(hashlib.sha256(rules).hexdigest(), skill)
+
     def test_frontmatter_quotes_descriptions_with_colons(self):
         from catalog import ROLES
         for name, data in ROLES.items():

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-11-01",
+  "reviewed": "2026-12-01",
   "sources": {
     "vercel-labs/skills": {
       "commit": "92a9a34ac3bf88e695e468b90c7bf32f163d32c8",
@@ -1142,7 +1142,7 @@
       ]
     },
     "vercel-labs/agent-skills": {
-      "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "prefixes": [
         "skills/react-best-practices",
         "skills/web-design-guidelines",
@@ -1601,8 +1601,13 @@
         },
         {
           "path": "skills/web-design-guidelines/SKILL.md",
-          "sha": "ceae92ab319216a68274168fba9b63b998b65997",
-          "size": 1231
+          "sha": "6e67f6e080d104973fe89a7903464c74d980edca",
+          "size": 2077
+        },
+        {
+          "path": "skills/web-design-guidelines/references/command.md",
+          "sha": "3eb3a212b7b89493922ea418489d4c6f67ae8bd5",
+          "size": 8055
         }
       ]
     },
@@ -1904,6 +1909,1095 @@
           "path": ".agents/skills/next-best-practices/suspense-boundaries.md",
           "sha": "5134fa4d909310f10a5ba348d3d746467cb03406",
           "size": 1366
+        }
+      ]
+    },
+    "GoogleChrome/modern-web-guidance": {
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "prefixes": [
+        "skills/modern-web-guidance/SKILL.md",
+        "skills/modern-web-guidance/guides"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358
+        },
+        {
+          "path": "skills/modern-web-guidance/SKILL.md",
+          "sha": "9eaafc0ad3a3ecc73dabe41d81ccee0f3725d1a5",
+          "size": 8890
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+          "sha": "00cb44a2b73a9f808a97e60abfff858cd82543d8",
+          "size": 51700
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/accessibility/accessible-error-announcement.md",
+          "sha": "725b6cfb216108d95bb742b417d57b5d2662ca47",
+          "size": 13642
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+          "sha": "299c9a93fa6737c33c68012bfd84be3b36287180",
+          "size": 2215
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/accessibility/respect-os-text-scale.md",
+          "sha": "4ed75063c0c3a56214640256db3bb6498d70908a",
+          "size": 7224
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/built-in-ai/language-detection.md",
+          "sha": "227dc6623662842e38989ee44868a507b81b6933",
+          "size": 6807
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/built-in-ai/language-model.md",
+          "sha": "aa19d1b8e4b8f60a74a33699e225bb75d32a3b3b",
+          "size": 22617
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/built-in-ai/prompt-api.md",
+          "sha": "aa19d1b8e4b8f60a74a33699e225bb75d32a3b3b",
+          "size": 22617
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/built-in-ai/summarizer.md",
+          "sha": "739018c712f0fe61f96423540d6b2d3b116990fb",
+          "size": 9566
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/built-in-ai/translator.md",
+          "sha": "339849cce0f6f41e6971b67df3c2d2ec00dac32b",
+          "size": 11341
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md",
+          "sha": "a5ce2e12dbcd7a811e1f3bcd9c2eba7eec6d9a77",
+          "size": 5809
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/atrule-support-conditionals.md",
+          "sha": "81250ff6e629d8b9b1744bc6ee029015beab9e7b",
+          "size": 5775
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/calculate-with-intrinsic-sizes.md",
+          "sha": "1eb062c0beabeb6d85b14199a70d01963e99e535",
+          "size": 10671
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/child-state-based-styling.md",
+          "sha": "71b161679469d1889ae2edd7158043edf7cdd9db",
+          "size": 4969
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/content-based-styling.md",
+          "sha": "2841d56ce04bccff4a55c117a946816322e52086",
+          "size": 5341
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/css-layout.md",
+          "sha": "b85ad03bcf16321e932c2f1988129aa24efd4fc8",
+          "size": 21844
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/css.md",
+          "sha": "b848c9f6c2c64bd18b740bed6bc04ed05f8da317",
+          "size": 12546
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+          "sha": "2d434606b45ff6e098b917ca777bcf2967fa3f6a",
+          "size": 5922
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/dynamic-sibling-styling.md",
+          "sha": "637f2d5bc2260095edf6cb782572bc18940603f2",
+          "size": 3689
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/fluid-scaling.md",
+          "sha": "df1a371cd57fb6ff0357db3ba2beb80cbf864624",
+          "size": 3317
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/individual-transform-properties.md",
+          "sha": "728d0c98025cae51073f15cdd2c0be5384393361",
+          "size": 3693
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+          "sha": "6c1191497980072340995cffbd61ee0231444c5b",
+          "size": 8248
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/reduce-style-repetition.md",
+          "sha": "4c8246dc4ef47d38ce2769cbaf5210cd9ef85029",
+          "size": 4011
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/responsive-design.md",
+          "sha": "201139cc40609b700871e99b5611dd7a3f7ca56d",
+          "size": 1885
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/selector-atrule-combinations.md",
+          "sha": "c6002f5212c7cf5a14191d276558b6d806093186",
+          "size": 3650
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/size-aware-styling.md",
+          "sha": "5085d5554327e241bdb9029d68c8dc0b4049ed33",
+          "size": 2993
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/style-parent-with-has.md",
+          "sha": "52eb109ebd562ec205ef6b5013ed23df144bae25",
+          "size": 13964
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/css/usage-aware-component-variations.md",
+          "sha": "3d66a3feba3f706accb3a9b1c86d5b4f8549b18f",
+          "size": 5270
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+          "sha": "05b587a3d3e26c84f10381ce6c7d5a4ca355650f",
+          "size": 8748
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/autofill-address-form.md",
+          "sha": "9513c71a42097087dae9e89154fe272049f76a2e",
+          "size": 5009
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/autofill-highlight-inputs.md",
+          "sha": "1f1affb3c7c31cbf395ac8422ac3058defbb974e",
+          "size": 3628
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/autofill-payment-form.md",
+          "sha": "7bbb76695a8ca3592652576aa81c919996b02172",
+          "size": 9970
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/autofill-sign-in-form.md",
+          "sha": "9d0a2bcccedd0609b9f89dca7ade111c9445d8c0",
+          "size": 10767
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/autofill-sign-up-form.md",
+          "sha": "45eb8635e601ca206b54777a20fc993c36bd972f",
+          "size": 11865
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+          "sha": "3c64efe9ab8ee40181771318ab2e3af45dd5cbff",
+          "size": 8564
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/branded-select-styling.md",
+          "sha": "658d240816d467878c92b214c2e3166eff567689",
+          "size": 5785
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+          "sha": "324bec62ecdef3a9596b8a8081ee09a42091f2d4",
+          "size": 8000
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md",
+          "sha": "ba3e6b5815be59d704e7e551b6aac933dfca64a3",
+          "size": 6042
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/forms.md",
+          "sha": "70ade723f074bee4dd855e17ba9212dfed6f584a",
+          "size": 19384
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/ime-safe-enter-submit.md",
+          "sha": "add93ece692d645890f024e26c2eb7485149700b",
+          "size": 6440
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/required-field-feedback.md",
+          "sha": "f136a4ba4f87501ea108b65d08f6a6cc99f11473",
+          "size": 14251
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/rich-media-picker.md",
+          "sha": "fd71324aae2815c2ff920f776e233eda41d5846e",
+          "size": 10728
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/select-menu-interaction.md",
+          "sha": "248e3117568f55badb7224fd8313564faa374b71",
+          "size": 13181
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/slider.md",
+          "sha": "eb43e894013b0b05bc4f27df3a23a5859cf0bdff",
+          "size": 6885
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/sms-otp-form.md",
+          "sha": "284286fa4c68ffe794f92caf07c39bc770fcb1c1",
+          "size": 12806
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/switch.md",
+          "sha": "9d4c608b25d12aa84c1cc9f3fd0ecb76c8578241",
+          "size": 2689
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/forms/validate-input-after-interaction.md",
+          "sha": "29ed1c6f13efa2ae7a600e6787b4b15074c5caad",
+          "size": 17625
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/accessible-web-components.md",
+          "sha": "2eae4944d7e433ebbab1eca151af3909577d54d4",
+          "size": 5239
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/custom-elements.md",
+          "sha": "516e3d4da732e7279bff8971efbf98c0750def2a",
+          "size": 12508
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/form-associated-custom-elements.md",
+          "sha": "4f3d2613e522d2c2deffb48d23dea1e447057ad6",
+          "size": 5012
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/html.md",
+          "sha": "75b22a024d21fc7cd3ef9a7ab088d32a6612246c",
+          "size": 21320
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/prerendering-custom-elements.md",
+          "sha": "dc5355d2cc815f2d9151269d3afeccc3c9931711",
+          "size": 3679
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/shadow-dom.md",
+          "sha": "5fd05d4ec185490bfccadf4aa15c86a624071c5c",
+          "size": 3922
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/styling-web-components.md",
+          "sha": "93fb7dc67aac5c4b9abc69e005d7abb012d5dbcd",
+          "size": 8891
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/html/web-components.md",
+          "sha": "0f3b15cfc4ef80f957fc684655d9055b7c0fa1e8",
+          "size": 6804
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/js/calculate-event-differentials.md",
+          "sha": "f40a7c391e58f352acfa65fca362ff8d9b6c3527",
+          "size": 8465
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/js/capture-location-agnostic-data.md",
+          "sha": "98cb37c9f24461c73163ee86ba51c9f726d33594",
+          "size": 9882
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/js/coordinate-global-events.md",
+          "sha": "83a5271f853667e44d09efdda5a520da8f1ad855",
+          "size": 4045
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/js/js.md",
+          "sha": "3945f6ca44653d925bafe7bf6cce092bb9a0e585",
+          "size": 30395
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/js/sort-high-precision-timestamps.md",
+          "sha": "95d88de1dd1dd154883fa813d0b4b57fe93b829b",
+          "size": 6708
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/js/support-global-calendar-systems.md",
+          "sha": "cc60f869514485af8e9dc5b67229e737b544128c",
+          "size": 5988
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/batch-analytics-events.md",
+          "sha": "a5ca12cac9bc17d452ebf5c76f9d9c509d17569f",
+          "size": 6594
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/break-up-long-tasks.md",
+          "sha": "d6346a92594ee2d645ac13799ed8c5cdc45a8d23",
+          "size": 3190
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/calculate-total-foreground-time.md",
+          "sha": "d24cb256dec3919a10fbe1b4ea55f7c398971eed",
+          "size": 2978
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/conditional-async-dependencies.md",
+          "sha": "a7c5445aeb0d705ec217c5b0c1267f33dd64e2e3",
+          "size": 5419
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/custom-ml-model-inference.md",
+          "sha": "356c192e1dc4c7e60dddc1b2004a64b4155a787f",
+          "size": 19782
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/data-parallel-computation.md",
+          "sha": "889852bb7f7257a156f962a4c9bb3d4b75de0cc5",
+          "size": 19270
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+          "sha": "4a8c54894ddd13d62182f777048c91f43b9e3023",
+          "size": 6418
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+          "sha": "44caa622d4b50b1d3826b380fc068dca1ecfabd8",
+          "size": 3367
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/deliver-optimized-decorative-images.md",
+          "sha": "d31dad97952f2146296fe697c88777a75d3af759",
+          "size": 2918
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/deprioritize-background-fetches.md",
+          "sha": "f0dc0a7a58fcb1061d543735a4a5a41050bdbdb0",
+          "size": 1870
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/detect-initial-visibility-state.md",
+          "sha": "30f82a552a1a9b7584fd1b7923ab91776f8f09dd",
+          "size": 4675
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/efficient-background-processing.md",
+          "sha": "fe59af2fadf3d33b7584201559657e56287642bf",
+          "size": 5141
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/faster-spa-view-transitions.md",
+          "sha": "f2b0889047701d1b95bad5a3c7d792157fb41c18",
+          "size": 3733
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/flicker-free-client-side-ab-testing.md",
+          "sha": "37233117916a61829e87d047803856b231f265d5",
+          "size": 8671
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/full-session-analytics.md",
+          "sha": "584e3277af9abbce6dbeea71c7bc300f23f229aa",
+          "size": 5842
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/identify-heavy-scripts.md",
+          "sha": "ce45e1eece014aedda14c337038711606d5b971b",
+          "size": 4333
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+          "sha": "e7f1170e3e6b7892c9f34d84cd897358213e106c",
+          "size": 8912
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+          "sha": "8d467f3dc561140982b342d2417c6d8593c2372e",
+          "size": 7645
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/interaction-paint-timing.md",
+          "sha": "b0bfc4a87421aa49e2fd3d2475be35abd333e8ef",
+          "size": 11508
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+          "sha": "77173f4628937dfc6bd4d933f42500d8ef381440",
+          "size": 3432
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/large-scene-rendering.md",
+          "sha": "c00b35d91b06f15eb42472f7bb3ef4d746f2c30a",
+          "size": 23077
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/lazy-load-video-and-audio.md",
+          "sha": "de639ddc74cf21a4cdc64ac8e555cbb1c283e9cd",
+          "size": 9789
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+          "sha": "c07bf3f6f949b4621431a264a5442a16c93e6149",
+          "size": 4592
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+          "sha": "cf317756974879972d98fd5a2c3f5415ecdd4b1c",
+          "size": 3357
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/optimize-script-priority.md",
+          "sha": "ed5cad7e205d5d9ee2cf6b1090a3fc8be7efa95e",
+          "size": 2650
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/out-of-order-html-streaming.md",
+          "sha": "b89e1a9b81116c869de58e495965d0a86a69cb14",
+          "size": 12520
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/performance.md",
+          "sha": "59151f969379bca9f4bc173ee35cb4d2d8c4f43b",
+          "size": 21115
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/resolution-optimized-pseudo-elements.md",
+          "sha": "da5f76d545f9b5b508195b3483b0d804abbf80aa",
+          "size": 2378
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/performance/schedule-tasks-by-priority.md",
+          "sha": "06d76fbc78caf0302c223c248da3e1d186dadd0a",
+          "size": 3866
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/privacy/privacy.md",
+          "sha": "c6fe3610e59417e2925ed0a2aedc668eaf4e0678",
+          "size": 11213
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/pwa/install-web-app.md",
+          "sha": "e99d14f9713654dff9334e737a6ece9d61f86bca",
+          "size": 15335
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/pwa/migrate-web-app-origin.md",
+          "sha": "078ba7c06a142ffa7f94dca63345a7ff69f3c600",
+          "size": 3700
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/client-side-encryption.md",
+          "sha": "3d359ae33fc1ff22fec9faf7156f1f882eab7721",
+          "size": 15165
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/digital-signatures.md",
+          "sha": "0aea909fc3b4b371556797c408cc86103636f6c1",
+          "size": 10172
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/local-network-access.md",
+          "sha": "59c5d04164d1bee8d64e8c4b476e510ab23dacb5",
+          "size": 12618
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/passkey-authentication.md",
+          "sha": "05d89e4b87a60324140733da65dc18eb9cac05e4",
+          "size": 12033
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/passkey-conditional-create.md",
+          "sha": "2a05eff9a3d10f2b8529cc23f798accbfc1562b2",
+          "size": 8040
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/passkey-management.md",
+          "sha": "65e33d47a4bf1bc020e4d98480077a4c264902c4",
+          "size": 17759
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/passkey-reauthentication.md",
+          "sha": "64b1a77a7d7d75878647e8ae2232a3996caa6c8e",
+          "size": 6512
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/passkey-registration.md",
+          "sha": "fbc0d0a081d4e25d7bd447decff6cce0b859ff28",
+          "size": 10583
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/passkeys.md",
+          "sha": "f002798d5595613748324dfe6079a6075d304fc6",
+          "size": 4973
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/quick-sign-ins.md",
+          "sha": "251aa8920bec3f39e797e2704f750046df02c399",
+          "size": 17882
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/restrict-outbound-connections.md",
+          "sha": "1e83d1ae498fa6f29b443a0ebe5cf867d379eaf2",
+          "size": 13539
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/sanitize-untrusted-html.md",
+          "sha": "a1a051bbedef63f2758d2d9773e1b2fafee35cfd",
+          "size": 5745
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/secure-external-subresources.md",
+          "sha": "464250a9310f8367b2ca4fe4a76198d3cfbca6f7",
+          "size": 14841
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/security.md",
+          "sha": "c1b0a640385739bffb77ffc3f5f92d3d79e2831f",
+          "size": 33485
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/trusted-types.md",
+          "sha": "121c918bd525eecae9d91f7ebb0f6f50bb1f20d6",
+          "size": 7437
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/validate-origins.md",
+          "sha": "c3bafd1c31f89f41654fa76d0aaad34bbe1e8171",
+          "size": 13018
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/security/verify-email-ownership.md",
+          "sha": "50b1542b16ede39cbf7739bee59314dd9102b8f3",
+          "size": 14874
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/carousel-slide-effects.md",
+          "sha": "3c570bf9ee7239a1518c5c24c96a9765c8650b6b",
+          "size": 10358
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/component-specific-light-dark-theme.md",
+          "sha": "0b7c413173aae61e9f5ed1810c84c082aaa4eb7d",
+          "size": 9737
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/icons.md",
+          "sha": "19c357184f0e126ece3a59a7b011936389f3a362",
+          "size": 18343
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/position-aware-tooltips.md",
+          "sha": "310b1c236485617a8c1baa1064d6bdf15afe6171",
+          "size": 9009
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/pull-to-reveal.md",
+          "sha": "42bb5314e1c11468994629b3d4b003263722daa4",
+          "size": 5137
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/responsive-table.md",
+          "sha": "61fc1cf57470beb550b96226223c859d3ea3b237",
+          "size": 4556
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/scroll-position-aware-elements.md",
+          "sha": "97ef66d92d8763c19ee73f469933a79d8bc0c8f7",
+          "size": 4349
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+          "sha": "c4e97fcf5a5cce98f352e947f9b778030bc56d2b",
+          "size": 6774
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/scrollability-affordance-hints.md",
+          "sha": "0807b7c8c3a3a8ddb5191c46e7cbe5560b97aff1",
+          "size": 12224
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+          "sha": "28878eea0674f3a0ee5e01540ae8fda51fa6d355",
+          "size": 7191
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+          "sha": "07f04ceaaafce6ec92b87cd52b78200bc5da768a",
+          "size": 16466
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/state-aware-sticky-headers.md",
+          "sha": "1cadea81e67661b32b01751ebc605d22b87331b8",
+          "size": 6885
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-atoms/viewport-aware-dropdowns.md",
+          "sha": "7eb8eb25794ac93bf6256a7d35642934544ef103",
+          "size": 10736
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/2d-panning.md",
+          "sha": "88a5fddf808bf77c41ec063551f4320828f31a3c",
+          "size": 9427
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/anchor-positioning-tab-underline.md",
+          "sha": "640a84376e65b699c0aed8c45585d08dfc9c69a9",
+          "size": 4080
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+          "sha": "5095af15d71fd8e82e4fc1fcc7e2d980f6a793b0",
+          "size": 7840
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+          "sha": "bae644c412350ebd01d24de6ac98bd6857b8ddc5",
+          "size": 11491
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/carousel-snap-highlights.md",
+          "sha": "f90c76638ccc407fc0a0d717d556dfcdab9ca2a8",
+          "size": 7678
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+          "sha": "3998f7e2c3b2e841cf06382e02556337dbfb9604",
+          "size": 14282
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/cross-document-transitions.md",
+          "sha": "fe30d7c87d746667a8473843599d72a74ee4ffa8",
+          "size": 4555
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/custom-button-actions.md",
+          "sha": "3d5ef488b2e3a8ec70ee511a3a8b401777de49e5",
+          "size": 8609
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/declarative-dialog-popover-control.md",
+          "sha": "3611fc21a4d8723b47739ec9f18b89e604ad5b9f",
+          "size": 8950
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/directional-navigation-transitions.md",
+          "sha": "1969eb07257614e4f5fea076379a633c9ef4194b",
+          "size": 5225
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/drag-and-drop.md",
+          "sha": "5538fae80f544f828e769f604d0b1a5c225fbe6f",
+          "size": 17181
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/drag.md",
+          "sha": "2e0cc76020f10add70532e98b9a67511039051d2",
+          "size": 7033
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sibling-animations.md",
+          "sha": "01d9c6cbb15e64ff19798c19a22943bcf1e067e3",
+          "size": 4729
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sort.md",
+          "sha": "e29f5afb748f4660f310970f8a6c31f6888886ac",
+          "size": 7149
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/group-element-transitions.md",
+          "sha": "be67fe38be82afc8053858210b5e2a66ab9f70e8",
+          "size": 6365
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/highlight-text-ranges.md",
+          "sha": "8a68dd656fa375b3a480211c0f57d519bfefcd22",
+          "size": 6525
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/interactive-content-reveal.md",
+          "sha": "249a3e0a6e5d6989ee5aefeec59399ef89204c30",
+          "size": 5846
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-action-previews.md",
+          "sha": "f00a094ee8fc9f623b0bf92c3a3b52814e08a2f5",
+          "size": 5775
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips.md",
+          "sha": "75772e615313b20f34d41df2dc5d9269ab38acfc",
+          "size": 21179
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/light-dismiss-a-dialog.md",
+          "sha": "6fef5fa957ad0512ff7949e0e235d730788b74d7",
+          "size": 4244
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+          "sha": "b76a9351e2415ecd49efe04ab0b741f40caf34d0",
+          "size": 7787
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/move-dom-element-without-losing-state.md",
+          "sha": "54097376c1845963ccc6028b77d5657f53eaf90f",
+          "size": 3851
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+          "sha": "6a0175d0ebd139177d278f7bf58180feefbd34d9",
+          "size": 9753
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/persistent-top-layer-ui.md",
+          "sha": "cc695f026fce35673832f965a39de4900117dff3",
+          "size": 2345
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/physics-based-easing.md",
+          "sha": "e7276daa3c7b5bd5c1b86bdbb8a73049bda2dc2b",
+          "size": 5954
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/platform-controls-dismiss-dialog.md",
+          "sha": "f5432c6774d259812925cf4b2ee0f716b44bc7df",
+          "size": 3480
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/prevent-page-scroll-under-modal-dialog.md",
+          "sha": "93bcfbdca9d7713c92271ad0f61aeabc81f528b5",
+          "size": 5089
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+          "sha": "281acc653aa4fc0170460f303dac232341d3db43",
+          "size": 8485
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+          "sha": "98e4f8387c1fc3bad525adc4944a25c5f37a33fd",
+          "size": 12024
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+          "sha": "b501a5e30eb5a0d9c9d17c079dfe6f160266f4eb",
+          "size": 7630
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-entry-exit-effects.md",
+          "sha": "1d323045be8e2e5275c3da181afce6ae2684bede",
+          "size": 10057
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-realtime-feedback.md",
+          "sha": "da159df10d65514bb9eeddc2d00f006eeae93f3d",
+          "size": 10987
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-state-sync.md",
+          "sha": "c23b5c40b589eafe4588fdafefb90274c4e31098",
+          "size": 5546
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+          "sha": "242182d651f204f915045ed3b99d5633fb8828ef",
+          "size": 5949
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/scrollytelling.md",
+          "sha": "afc40ce2f1d9c9b04a72edabc97d8771f5191dd2",
+          "size": 9013
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/search-hidden-content.md",
+          "sha": "984e66f6f91efbaaef58c5325778175357362345",
+          "size": 6967
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+          "sha": "92329e484637910e44079e1f5f21fb6e6e033e75",
+          "size": 9011
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/spatial-navigation.md",
+          "sha": "38c9dd49617fba0999c68038a2c35c5225ad7c50",
+          "size": 6937
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-remove.md",
+          "sha": "2a6fcf5bb0ebb2e0c521a7b1ae3c0d6afbaacb5a",
+          "size": 34703
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-reveal.md",
+          "sha": "b6b9975c56478cdea85d548968f06d4367d374a5",
+          "size": 14518
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+          "sha": "bb969b7abd1c0d9ea7aa15a5b01bad76246e19b5",
+          "size": 15102
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/app-menus.md",
+          "sha": "9650fc7a15aa72101a3a2944b98127849f8a5c23",
+          "size": 16817
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/breadcrumbs.md",
+          "sha": "9d6bb15fc9e92d1ebca17fe67badfae281e90c6b",
+          "size": 12640
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/card.md",
+          "sha": "81fb9732532c56f07b289dddd9a0b9e327e5d1ea",
+          "size": 8413
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/carousel.md",
+          "sha": "9867cfd054ba30df8c4fa1ef409dbb31527e897a",
+          "size": 19827
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+          "sha": "6b828c1296c2bb2fbe62a60500f8533cb219b1bd",
+          "size": 5878
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/context-menu.md",
+          "sha": "ecc06d9ec27fa560d7c9454615d6dbde5c219318",
+          "size": 11763
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+          "sha": "5f8d39ec6db3564800b2cbc5480d456aa41af14d",
+          "size": 15754
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+          "sha": "cec6288b60fc3bc74a38c395bc8648083bd03415",
+          "size": 9388
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/dialog.md",
+          "sha": "b23c8941c64ff0643f43d52cc40f6bc9ed418a19",
+          "size": 13252
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+          "sha": "7bb8e2fa84770b41871b468a0178193abec77ad4",
+          "size": 22446
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/menu.md",
+          "sha": "11b9561ea3ce36a32fdc9e74662cfefa5e7d66e3",
+          "size": 32328
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/navbar.md",
+          "sha": "381dfb29616c76809440064b64d23f712f40e7dc",
+          "size": 18900
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/navigation-drawer.md",
+          "sha": "6c5a6abb18ac3b01438fa04cbd2684a120cbcd97",
+          "size": 20826
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/persistent-app-tours.md",
+          "sha": "c0317d144a6f7237dbfa934710e77b4307fa1d59",
+          "size": 12084
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+          "sha": "f7947e3b9dfcf5172d2ee822d466e4449bd3fbdd",
+          "size": 14671
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/progress-ring.md",
+          "sha": "85982fa9ae589bc03ce207a960e318e3f6d06896",
+          "size": 7212
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/progress.md",
+          "sha": "b71747baa3000036a51c2565c52cf5ecf7144f80",
+          "size": 10867
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/scrollspy.md",
+          "sha": "1bf1a499ccbb55dfa75fcffc2a61706693c2c9bf",
+          "size": 7036
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/spinner.md",
+          "sha": "0c204ecf4d6e2646657fc7424e6031e2c40e0817",
+          "size": 6025
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/stack-drill-down.md",
+          "sha": "29da23ab027279e7fa717e62545ffee9858bacc8",
+          "size": 37348
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+          "sha": "e3501e55e2e7602474b1ea4637490fa4256421ff",
+          "size": 22204
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/ui-components/toolbar.md",
+          "sha": "7eaec37eda4239ff0e1d47941dcbc48337e80191",
+          "size": 22862
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+          "sha": "57dc0343fe5031aa731499ca65dd137bad23be05",
+          "size": 9024
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+          "sha": "bdf54c461650548c7282d95810b3a27f15cd044d",
+          "size": 7706
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/user-experience/natural-interactions.md",
+          "sha": "52b66b65ce0aa0257634a1617087ee72cf19c89d",
+          "size": 10530
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/adapt-scrollbar-to-contrast-preferences.md",
+          "sha": "d01e348e3701968c5b1cd1baae506d9461e79817",
+          "size": 3993
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/apply-webgl-shaders.md",
+          "sha": "b3555287792329efa577b202c1f75e5e7bc16765",
+          "size": 13434
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+          "sha": "aca32caf16bdbdcc6dc3a77f0b6ac83699a1ab98",
+          "size": 4231
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/color.md",
+          "sha": "8ada8bd8fdb92623602c4bcd3ef4c88fec3fcfef",
+          "size": 4843
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/complex-shapes.md",
+          "sha": "880ba3af9fae89f0e8df72eb94f221cd501befe8",
+          "size": 3592
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/contrast-color.md",
+          "sha": "f58f80b0b4f50add1e99cb452222dad031413727",
+          "size": 7263
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/custom-text-decorations.md",
+          "sha": "aa02bd6f34c3d7db296fd89e89d1ea68b9bf7058",
+          "size": 16762
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/customize-scrollbar-color-and-thickness.md",
+          "sha": "9232910108749e70df6217747872d363942a3364",
+          "size": 3298
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/dark-mode.md",
+          "sha": "00627982c4af033439065f1ea0e487b3252f5777",
+          "size": 17517
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+          "sha": "8ac422997b6c18ecf72de0acdd4c924d1d59c2cc",
+          "size": 6541
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/export-html-media-from-canvas.md",
+          "sha": "3bbad4047bdf10cf32556fbf1e49153d68c0474d",
+          "size": 17583
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/expose-canvas-content-to-browser-features.md",
+          "sha": "b8f716a3ff84e89179fd5069a9afe28d7e9a8a28",
+          "size": 20105
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility.md",
+          "sha": "5d259bcf1315e247c6eafd025228eaa6960ffd52",
+          "size": 5209
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/interactive-content-in-3d-scenes.md",
+          "sha": "733ed31c85c7b86d4237c2a4871479c1f259da31",
+          "size": 19599
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+          "sha": "b45f5f29ff5abe0f013a562e49725a9dde33a522",
+          "size": 4872
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/shaped-cutouts.md",
+          "sha": "83a749b0bbeb9c543905ade538f1e4e27442de5a",
+          "size": 7311
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/teaser.md",
+          "sha": "8f12ce05533cf8de5e607c3ddf3ea71868f3db58",
+          "size": 6021
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/typography.md",
+          "sha": "80ba1267aa3ebaefcdf6ec71c7f42d8bb34b45f0",
+          "size": 3678
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/visual-effects.md",
+          "sha": "1bdc987d58d48b38f4d2b436b808a709cad87179",
+          "size": 4907
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/visually-stable-font-fallbacks.md",
+          "sha": "62523adf2e28608750f25be820dd5c54edfdd45c",
+          "size": 2978
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/visually-stable-mixed-fonts.md",
+          "sha": "e2c3035ac0bea1e26e060bd3f72ad7cfd246f1a8",
+          "size": 2914
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/visual-design/visually-texture-content.md",
+          "sha": "4bbe1d26e808cc5e7ef1f6060b6b79cdcd4200f1",
+          "size": 3814
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/wasm/cpp-on-the-web.md",
+          "sha": "b42460a7c0d87e5c17e36bbc72e471cca58b61e7",
+          "size": 8186
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/webmcp/agentic-forms.md",
+          "sha": "c47d285a89fb56cef61a368690fca83182860cdc",
+          "size": 6382
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/webmcp/agentic-javascript-tools.md",
+          "sha": "41fab132ab8a0b963070e2a94350e0ed87e4c401",
+          "size": 28331
+        },
+        {
+          "path": "skills/modern-web-guidance/guides/webmcp/webmcp.md",
+          "sha": "f8e7c70e4cd2d8f681390b2b1b322e6aa95a353b",
+          "size": 4369
         }
       ]
     }

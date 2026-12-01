@@ -173,6 +173,7 @@ function syncIndividualSkills(c) {
   if(stack==='nextjs')enabled.add('next');
   for(const input of form.querySelectorAll('[name=skill]')) {
     let applies=enabled.has(catalog.skills[input.value].pack);
+    if(input.value==='modern-web-guidance'&&!['react-vite','nextjs','web'].includes(stack))applies=false;
     if(['workflow','debug'].includes(input.value)&&c.coordinator!=='superpowers')applies=false;
     if(input.value==='matt-workflow'&&c.coordinator!=='matt')applies=false;
     input.disabled=!applies;input.closest('label').hidden=!applies;
@@ -233,6 +234,9 @@ async function boot() {
   try {
     catalog = await api('/api/catalog');defaults = catalog.defaults;
     if (catalog.installation) {await bootAdditions();return;}
+    const basePacks=catalog.packs.filter(pack=>pack.default).length;
+    $('base-pack-count').textContent=`${basePacks} paquetes de base`;
+    $('optional-pack-count').textContent=`${catalog.packs.length-basePacks} opcionales`;
     for (const [value, text] of Object.entries(catalog.agents)) {
       const option = document.createElement('option');option.value=value;option.textContent=text;form.elements.agent.append(option);
     }

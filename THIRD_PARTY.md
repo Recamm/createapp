@@ -2,7 +2,17 @@
 
 Las fuentes originales se conservan sin modificar en la caché por hash y se reconstruyen bajo `.createapp/vendor/` al inicializar. Los perfiles ca-* son adaptaciones de integración y no implican afiliación con sus autores.
 
-Catálogo base revisado: 2026-10-24. Impeccable y Find Skills incorporados: 2026-11-01.
+Catálogo base revisado: 2026-10-24. Impeccable y Find Skills incorporados: 2026-11-01. Modern Web Guidance incorporado y selección de Vercel actualizada: 2026-12-01; los demás snapshots se conservan.
+
+## GoogleChrome/modern-web-guidance
+
+- Fuente: https://github.com/GoogleChrome/modern-web-guidance/tree/9eb7c2884b645e85d6da1731fcaa96f5146f01a6
+- Commit: `9eb7c2884b645e85d6da1731fcaa96f5146f01a6`
+- Selección: skills/modern-web-guidance/SKILL.md y 214 guías Markdown originales sin modificar.
+- Integración: perfil adaptado ca-modern-web-guidance; no incluye CLI, plugins, políticas TOML, hooks ni skills de extensiones de Chrome.
+- Licencia: Apache-2.0.
+- Archivos de licencia incluidos:
+  - [LICENSE](third-party/GoogleChrome/modern-web-guidance/LICENSE)
 
 ## vercel-labs/skills
 
@@ -76,8 +86,9 @@ Catálogo base revisado: 2026-10-24. Impeccable y Find Skills incorporados: 2026
 
 ## vercel-labs/agent-skills
 
-- Fuente: https://github.com/vercel-labs/agent-skills/tree/063bee94c3f4df8453406c830b0a7df0f2860278
-- Commit: `063bee94c3f4df8453406c830b0a7df0f2860278`
+- Fuente: https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb
+- Commit: `5a37a6329fbad3666c3207392a6a7c0110e92efb`
+- Web Design Guidelines incluye el snapshot local references/command.md, con origen y SHA-256 documentados en su SKILL.md. React y Composition no cambian de contenido.
 - Archivos de licencia incluidos:
 
 ## supabase/agent-skills

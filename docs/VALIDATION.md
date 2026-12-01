@@ -1,5 +1,21 @@
 # Validación de CreateApp
 
+## 0.2.3: Modern Web Guidance y revisión de vigencia
+
+Fecha: 1 de diciembre de 2026.
+
+- Base antes del cambio: 64 pruebas, 61 aprobadas y 3 omitidas. Después: 69 pruebas, 66 aprobadas y las mismas 3 omitidas (enlaces simbólicos no disponibles y dos pruebas POSIX).
+- Modern Web Guidance opcional y desmarcado: se incluye en web, React/Vite y Next.js, se excluye de Python/backend y respeta la selección individual. No se incorporó ECC completo.
+- Instalación inicial y agregado incremental sin red, con perfiles para Copilot y Claude, 214 guías Markdown, SKILL.md y licencia originales. Hash y tamaño verificados para las 573 entradas del catálogo completo.
+- Pruebas de preservación de fuentes anteriores, no reinstalación y diagnóstico del CLI opcional sin ejecutarlo. Node.js 22+ solo se requiere para ese CLI, no para configurar ni consultar las guías locales.
+- Selección de Vercel actualizada: Web Design Guidelines incluye sus reglas locales y su SHA-256 coincide con el declarado por upstream. React y Composition no cambian de contenido.
+- Navegador integrado Chromium: contador de paquetes derivado del catálogo, vista previa web, exclusión en Python, configuración real con Copilot/Claude y agregado posterior de Debug, Find Skills y Modern Web Guidance. Al reabrir no se vuelven a ofrecer; sin desbordamiento horizontal a 390 px.
+- Compilación Windows x64 con Python 3.11.9, PyInstaller 6.22.3 y hooks contrib 2026.10. Smoke del binario con PATH vacío: versión 0.2.3, primera configuración con todos los paquetes, consulta UX, diagnóstico, agregado de UX/Find Skills/Modern Web Guidance y repetición con cero agregados. ZIP comprobado por SHA-256 y licencia de Google incluida.
+- Sintaxis Python comprobada con compileall, JavaScript con node --check y script de instalación Windows con el parser de PowerShell. Pylance no respondió a las consultas de sintaxis; no se afirma un análisis estático completo.
+- Questionary y PyInstaller continúan en sus versiones publicadas actuales. Graphify 0.9.95 conserva Python 3.10+; la versión 0.9.124 exige 3.11.5+ y no se migró automáticamente. Se compararon los demás proveedores con upstream y se documentaron los snapshots conservados en el README.
+
+Pendiente: ejecutar los workflows actualizados en GitHub y validar los otros sistemas en runners nativos. No se publicaron releases ni se modificó la instalación global; la release pública consultada sigue en 0.2.0. No se ejecutó el script de navegador independiente: las comprobaciones fueron con Chromium integrado, no Safari/iPhone real.
+
 ## 0.2.2: skills incrementales en Windows
 
 Fecha: 1 de noviembre de 2026.
